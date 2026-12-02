@@ -1,0 +1,35 @@
+{
+  "name": "backend",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node scripts/seed.js",
+    "migrate:images": "node scripts/migrate-images.js"
+  },
+  "dependencies": {
+    "@hocuspocus/server": "^2.15.3",
+    "@supabase/supabase-js": "^2.45.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "html-to-docx": "^2.0.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.8.0",
+    "marked": "^14.1.0",
+    "morgan": "^1.10.0",
+    "multer": "^2.5.0",
+    "sanitize-html": "^2.13.0",
+    "ws": "^8.23.1",
+    "yjs": "^13.6.33"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

@@ -1,0 +1,22 @@
+.error { margin: 0; padding: 10px 12px; border-radius: var(--radius-md); background: var(--color-danger-soft); color: var(--color-danger); font-size: 13px; }
+.fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.legend { font-size: 13px; font-weight: 500; color: var(--color-text-secondary); margin-bottom: 8px; padding: 0; }
+.option {
+  display: flex; gap: 12px; padding: 12px 14px; border-radius: var(--radius-md); cursor: pointer;
+  border: 1px solid var(--color-border); background: var(--color-white);
+}
+.option:hover { background: var(--color-surface); }
+.selected, .selected:hover { border-color: var(--color-accent); background: #f4f8fe; }
+.radio { margin: 3px 0 0; accent-color: var(--color-accent); }
+.optionText { display: flex; flex-direction: column; gap: 2px; }
+.optionTitle { font-size: 14px; font-weight: 500; }
+.optionDesc { font-size: 13px; color: var(--color-muted); }
+.targetField { display: flex; flex-direction: column; }
+.select { height: 44px; border: 1px solid var(--color-border-strong); border-radius: var(--radius-md); padding: 0 10px; font-size: 14px; background: var(--color-white); }
+.types {
+  margin: 0; padding: 10px 12px; border-radius: var(--radius-md); background: var(--color-surface);
+  display: grid; gap: 4px; font-size: 12px;
+}
+.typeRow { display: grid; grid-template-columns: 110px 1fr; gap: 8px; }
+.typeRow dt { color: var(--color-text-secondary); font-weight: 500; }
+.typeRow dd { margin: 0; color: var(--color-muted); word-spacing: 4px; }

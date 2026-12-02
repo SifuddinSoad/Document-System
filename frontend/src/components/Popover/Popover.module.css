@@ -1,0 +1,8 @@
+.wrap { position: relative; display: inline-flex; }
+.panel {
+  position: absolute; top: calc(100% + 4px); z-index: 60; min-width: 180px;
+  background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg); padding: 6px;
+}
+.left { left: 0; }
+.right { right: 0; }

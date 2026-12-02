@@ -1,0 +1,5 @@
+.form { display: flex; flex-direction: column; gap: 16px; }
+.or { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--color-muted); }
+.or::before, .or::after { content: ''; flex: 1; height: 1px; background: var(--color-border); }
+.error { margin: 0; padding: 10px 12px; border-radius: var(--radius-md); background: var(--color-danger-soft); color: var(--color-danger); font-size: 13px; }
+.actions { display: flex; justify-content: flex-end; gap: 8px; }

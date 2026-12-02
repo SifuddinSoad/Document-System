@@ -1,0 +1,38 @@
+.invite { display: flex; gap: 8px; flex-wrap: wrap; align-items: flex-start; }
+.email { flex: 1 1 240px; }
+.roleField { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 13px; font-weight: 500; color: var(--color-text-secondary); }
+.select { height: 44px; border: 1px solid var(--color-border-strong); border-radius: var(--radius-md); padding: 0 10px; font-size: 14px; background: var(--color-white); }
+.inviteButton { height: 44px; margin-top: 25px; }
+.readOnly { margin: 0; padding: 10px 12px; font-size: 13px; color: var(--color-text-secondary); background: var(--color-surface-2); border-radius: var(--radius-md); }
+.people { display: flex; flex-direction: column; }
+.heading { margin: 0 0 6px; font-size: 14px; font-weight: 600; }
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.person { display: flex; align-items: center; gap: 12px; padding: 8px 0; }
+.personInfo { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.personName { font-size: 14px; font-weight: 500; }
+.personEmail { font-size: 13px; color: var(--color-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.roleText { font-size: 13px; color: var(--color-muted); padding-right: 8px; }
+.personActions { display: flex; align-items: center; gap: 4px; }
+.roleSelect { height: 34px; border: 1px solid var(--color-border-strong); border-radius: var(--radius-sm); padding: 0 8px; font-size: 13px; background: var(--color-white); }
+.remove {
+  width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; color: var(--color-muted);
+  display: flex; align-items: center; justify-content: center;
+}
+.remove:hover:not(:disabled) { background: var(--color-surface-2); color: var(--color-danger); }
+.footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; flex-wrap: wrap; }
+.footNote { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--color-muted); }
+.settingsRow { display: flex; justify-content: flex-end; margin: -12px 0 -8px; }
+.gear { width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; color: var(--color-text-secondary); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.gear:hover { background: var(--color-surface-2); }
+.settings { background: var(--color-surface); border-radius: var(--radius-md); padding: 12px 14px; }
+.check { display: flex; gap: 10px; align-items: center; font-size: 14px; }
+.confirm { background: var(--color-surface); border: 1px solid var(--color-border-strong); border-radius: var(--radius-md); padding: 12px 14px; font-size: 14px; }
+.confirm p { margin: 0 0 10px; line-height: 1.5; }
+.confirmActions { display: flex; justify-content: flex-end; gap: 8px; }
+.general { display: flex; flex-direction: column; gap: 8px; padding-top: 14px; border-top: 1px solid var(--color-border); }
+.generalRow { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.generalText { flex: 1; min-width: 200px; display: flex; flex-direction: column; }
+.linkIcon { width: 36px; height: 36px; flex: 0 0 36px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--color-surface-2); color: var(--color-text-secondary); }
+.linkOn { background: #e6f4ea; color: var(--color-success); }
+.plainSelect { height: 32px; border: 0; padding: 0; font: inherit; font-size: 14px; font-weight: 500; background: none; cursor: pointer; }

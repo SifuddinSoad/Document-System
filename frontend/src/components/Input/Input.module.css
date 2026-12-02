@@ -1,0 +1,19 @@
+.field { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 13px; font-weight: 500; color: var(--color-text-secondary); }
+.input {
+  height: 44px; padding: 0 14px; font-size: 15px;
+  border: 1px solid var(--color-border-strong); border-radius: var(--radius-md); background: var(--color-white);
+}
+.input:focus { outline: none; border-color: var(--color-accent); box-shadow: 0 0 0 3px var(--color-accent-soft); }
+.invalid { border-color: var(--color-danger); }
+.error { font-size: 12px; color: var(--color-danger); }
+.hint { font-size: 12px; color: var(--color-muted); }
+.control { position: relative; display: flex; }
+.control .input { flex: 1; min-width: 0; }
+.withToggle { padding-right: 44px; }
+.toggle {
+  position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px;
+  border: 0; border-radius: 50%; background: none; color: var(--color-muted);
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.toggle:hover { background: var(--color-surface-2); color: var(--color-text); }

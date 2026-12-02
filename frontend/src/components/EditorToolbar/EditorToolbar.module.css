@@ -1,0 +1,37 @@
+.toolbar {
+  position: relative; z-index: 20; margin: 0 16px; padding: 4px 8px 4px 12px;
+  display: flex; align-items: center; gap: 2px; flex-wrap: wrap;
+  background: var(--color-toolbar); border-radius: 24px;
+}
+.group { display: flex; align-items: center; gap: 2px; }
+.inlineGroup { display: flex; gap: 2px; }
+.spacer { flex: 1; min-width: 8px; }
+.tool {
+  min-width: 30px; height: 32px; padding: 0 4px; border: 0; border-radius: var(--radius-sm); background: transparent;
+  display: inline-flex; align-items: center; justify-content: center; gap: 1px; color: var(--color-text-secondary);
+}
+.tool:hover:not(:disabled) { background: rgba(60, 64, 67, 0.08); }
+.tool:disabled { opacity: 0.38; }
+.active, .active:hover:not(:disabled) { background: var(--color-accent-pressed); color: var(--color-text); }
+.divider { width: 1px; height: 20px; background: #c9cdd2; margin: 0 4px; }
+.sizeWrap { display: flex; }
+.sizeInput {
+  width: 36px; height: 26px; border: 1px solid #c9cdd2; border-radius: 4px; background: var(--color-white);
+  font-size: 13px; text-align: center; padding: 0;
+}
+.sizeInput:focus { outline: none; border-color: var(--color-accent); }
+.sizeInput:disabled { opacity: 0.5; }
+.glyph { font-size: 18px; line-height: 1; }
+.bold { font-weight: 700; font-size: 15px; }
+.italic { font-style: italic; font-family: Georgia, serif; font-size: 16px; }
+.underline { text-decoration: underline; font-size: 15px; }
+.colorGlyph { display: flex; flex-direction: column; align-items: center; font-size: 14px; font-weight: 600; line-height: 1; color: var(--color-text); }
+.colorBar { width: 16px; height: 3px; margin-top: 2px; border-radius: 1px; border: 1px solid rgba(0, 0, 0, 0.1); }
+.menuList { list-style: none; margin: 0; padding: 0; min-width: 160px; }
+.menuItem {
+  width: 100%; display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px 0 6px;
+  border: 0; background: none; border-radius: var(--radius-sm); font-size: 14px; text-align: left;
+}
+.menuItem:hover { background: var(--color-surface-2); }
+.menuActive { background: var(--color-accent-soft); }
+.tick { width: 20px; display: flex; justify-content: center; color: var(--color-accent); }

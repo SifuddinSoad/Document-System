@@ -1,0 +1,45 @@
+@import './variables.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { margin: 0; padding: 0; min-height: 100%; }
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--color-accent); text-decoration: none; }
+a:hover { color: var(--color-accent-hover); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* Editor: search highlights, suggestions, paint-format cursor */
+.search-match { background: #fde293; border-radius: 2px; }
+.search-current { background: #f9b54c; }
+.suggest-ins { color: #137333; text-decoration: underline; text-decoration-color: #137333; background: #e6f4ea; }
+.suggest-del { color: #a50e0e; text-decoration: line-through; background: #fce8e6; }
+.paint-cursor { cursor: copy; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff !important; }
+  @page { margin: 18mm; }
+}
+.suggest-fmt { border-bottom: 2px dotted #137333; background: #e6f4ea; }
+.ProseMirror [data-suggest-old] { box-shadow: -3px 0 0 #137333; background: #f3faf5; }
+.ProseMirror [data-suggest-split]::before { content: '¶'; color: #137333; margin-right: 4px; font-weight: 600; }
+/* Comments */
+.comment-mark { background: #feefc3; border-bottom: 2px solid #f9ab00; cursor: pointer; }
+/* Live cursors of other people (Yjs awareness) */
+.collaboration-cursor__caret { position: relative; margin-left: -1px; margin-right: -1px; border-left: 2px solid; border-right: 0; word-break: normal; pointer-events: none; }
+.collaboration-cursor__label {
+  position: absolute; top: -1.45em; left: -2px; padding: 1px 6px; border-radius: 4px 4px 4px 0; color: #fff; font-size: 11px;
+  font-weight: 500; font-style: normal; line-height: 1.4; white-space: nowrap; user-select: none; pointer-events: none; font-family: var(--font-sans);
+}
+@media print { .collaboration-cursor__caret, .collaboration-cursor__label { display: none; } .comment-mark { background: none; border: 0; } }
