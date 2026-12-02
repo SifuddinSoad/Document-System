@@ -1,0 +1,32 @@
+# Doc System — for a VPS with Docker / Dokploy.
+# Only `frontend` is public (port 80, put your domain on it in Dokploy);
+# it serves the app and proxies /api + /collab to `backend` on the internal network.
+services:
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 5000
+      TRUST_PROXY: 1
+      SUPABASE_URL: ${SUPABASE_URL:?set SUPABASE_URL}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY:?set SUPABASE_SERVICE_ROLE_KEY}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+      JWT_EXPIRES_IN: ${JWT_EXPIRES_IN:-7d}
+      STORAGE_BUCKET: ${STORAGE_BUCKET:-attachments}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-20}
+      CLIENT_URL: ${CLIENT_URL:-http://localhost}
+    expose:
+      - "5000"
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    environment:
+      BACKEND_URL: http://backend:5000
+    depends_on:
+      backend:
+        condition: service_healthy
+    # Dokploy: add your domain to this service (container port 80); Traefik handles 80/443 + HTTPS.
+    expose:
+      - "80"

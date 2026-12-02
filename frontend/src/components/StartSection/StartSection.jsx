@@ -14,7 +14,10 @@ const StartSection = ({ onCreate, onUpload, creating }) => (
         <button type="button" className={styles.card} onClick={onUpload}>
           <span className={`${styles.thumb} ${styles.dashed}`}>
             <Icon name="upload" size={36} strokeWidth={1.6} />
-            <span className={styles.types}>Word · Text · Markdown · HTML</span>
+            <span className={styles.uploadHint}>Import or attach</span>
+            <span className={styles.types}>
+              {['Word', 'Text', 'Markdown', 'HTML'].map((t) => <span key={t} className={styles.chip}>{t}</span>)}
+            </span>
           </span>
           <span className={styles.label}>Upload a file</span>
         </button>

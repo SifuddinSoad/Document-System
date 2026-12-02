@@ -18,6 +18,8 @@ const env = {
   jwtSecret: process.env.JWT_SECRET,
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',
   maxUploadMb: Number(process.env.MAX_UPLOAD_MB) || 5,
+  // Number of reverse proxies in front (nginx in Docker = 1), so rate limiting sees the real client IP.
+  trustProxy: Number(process.env.TRUST_PROXY) || 0,
 };
 
 env.isProduction = env.nodeEnv === 'production';
