@@ -7,6 +7,7 @@
 
 **URL:** https://document-systemfrontend.sadaqabazaar.com
 
+Test accounts (password for all: `password123`):
 
 | Email | Use it to |
 |---|---|
