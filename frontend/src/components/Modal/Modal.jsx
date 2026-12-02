@@ -8,6 +8,8 @@ const FOCUSABLE = 'button:not([disabled]), [href], input:not([disabled]), select
 const Modal = ({ open, title, onClose, children, footer, width = 520 }) => {
   const titleId = useId();
   const dialogRef = useRef(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
 
   useEffect(() => {
     if (!open) return undefined;
@@ -16,7 +18,7 @@ const Modal = ({ open, title, onClose, children, footer, width = 520 }) => {
     dialog?.querySelector(FOCUSABLE)?.focus();
 
     const onKey = (e) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') onCloseRef.current();
       if (e.key !== 'Tab' || !dialog) return;
       const items = [...dialog.querySelectorAll(FOCUSABLE)];
       if (!items.length) return;
@@ -32,7 +34,7 @@ const Modal = ({ open, title, onClose, children, footer, width = 520 }) => {
       document.body.style.overflow = '';
       previous?.focus?.();
     };
-  }, [open, onClose]);
+  }, [open]);
 
   if (!open) return null;
 
